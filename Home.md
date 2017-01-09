@@ -74,3 +74,29 @@ If successful, returns the user request's URI and a 302 (CREATED) status code.
 ### PUT /api/userrequest/verify/{code}
 Verifies a previously submitted user account request.
 Returns nothing.
+
+## OAuth providers
+
+### GET /api/protected/oauthproviders
+Returns a list of the possible OAuth providers.
+#### Example:
+#### URL:    
+https://localhost:8443/eurekaclinical-user-service/api/protected/oauthproviders
+#### Return: 
+[{"id":1,"name":"SSLTwitterProvider","description":"Twitter"},{"id":2,"name":"Google2Provider","description":"Google"},{"id":3,"name":"GitHubProvider","description":"GitHub"}]
+
+### GET /api/protected/oauthproviders/{id}
+Returns the OAuth provider with the specified numerical unique id, or a 404 (NOT FOUND) status code if no OAuth provider with the specified id is supported.
+#### Example:
+#### URL:    
+https://localhost:8443/eurekaclinical-user-service/api/protected/oauthproviders/1
+#### Return: 
+{"id":1,"name":"SSLTwitterProvider","description":"Twitter"}
+
+### GET /api/protected/oauthproviders/byname/{name}
+Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) status code if no OAuth provider exists with the specified name.
+#### Example:
+#### URL:    
+https://localhost:8443/eurekaclinical-user-service/api/protected/oauthproviders/byname/SSLTwitterProvider
+#### Return: 
+{"id":1,"name":"SSLTwitterProvider","description":"Twitter"}
