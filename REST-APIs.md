@@ -1,5 +1,3 @@
-# Welcome to the eurekaclinical-user-service wiki!
-
 The page documents the REST API calls for the user service layer.
 
 ## Supported authentication methods 
