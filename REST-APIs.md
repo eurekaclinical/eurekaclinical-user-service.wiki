@@ -98,3 +98,8 @@ Returns the OAuth provider with the specified unique name, or a 404 (NOT FOUND) 
 https://localhost:8443/eurekaclinical-user-service/api/protected/oauthproviders/byname/SSLTwitterProvider
 #### Return: 
 {"id":1,"name":"SSLTwitterProvider","description":"Twitter"}
+
+## Password reset
+
+###POST /api/passwordresetrequest/{username}
+Resets the password for the user with the specified unique username.
